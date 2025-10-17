@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="{% url 'search' %}">
+        <p>
+            <label for="name">Position: </label>
+            <input type="text" value="{{params.position}}" name="position" id="position">
+        </p>
+
+        <p>
+            <label for="name">Min: </label>
+            <input type="number" value="{{params.min}}" name="min" id="min">
+        </p>
+
+        <p>
+            <label for="name">Max: </label>
+            <input type="number" value="{{params.max}}" name="max" id="max">
+        </p>
+
+        <p>
+            <label for="name">Shaxri: </label>
+            <input type="text" value="{{params.city}}" name="city" id="city">
+        </p>
+
+        <button type="submit">Qidirish</button>
+
+    {% for xodim in xodimlar  %}
+            <h3>Xodim: {{xodim.id}} - {{xodim.name}}</h3>
+            <p>Yoshi: {{xodim.age}}</p>
+            <p>Lavozimi: {{xodim.position}} at {{xodim.department}}</p>
+            <p>Oyligi: {{xodim.salary}}</p>
+            <p>Shaxri: {{xodim.city}}</p>
+            <p>Ishga kirgan sanasi: {{xodim.join_date}}</p>
+        {% empty %}
+            <p>Xodim topilmadi!</p>
+        
+    {% endfor %}
+    </form>
+</body>
+</html>

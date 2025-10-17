@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <a href="{% url 'index' %}">Bosh sahifa</a>
+
+    <h1>{{xodim.name}}</h1>
+        <p>ID: {{xodim.id}}</p>
+        <p>Yoshi: {{xodim.age}}</p>
+        <p>Lavozimi: {{xodim.position}} at {{xodim.department}}</p>
+        <p>Oyligi: {{xodim.salary}}</p>
+        <p>Shaxri: {{xodim.city}}</p>
+        <p>Ishga kirgan sanasi: {{xodim.join_date}}</p>
+</body>
+</html>

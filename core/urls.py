@@ -1,0 +1,13 @@
+from django.urls import path
+from . import views
+
+
+urlpatterns = [
+    path("", views.index, name="index"),
+    path('create/', views.create, name="create"),
+    path('search/', views.search, name="search"),
+    path('statistic/', views.statistika, name="statistic"),
+    path('xodim/<int:pk>', views.xodim, name="xodim"),
+    path('edit/<int:pk>', views.edit, name="edit"),
+    path('delete/<int:pk>', views.delete, name="delete"),
+]
